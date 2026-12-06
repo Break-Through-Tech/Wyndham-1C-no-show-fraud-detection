@@ -11,7 +11,7 @@
 | Name             | GitHub Handle | Contribution                                                             |
 |------------------|---------------|--------------------------------------------------------------------------|
 | Ellie Torres    | @ellie.ana.torres@gmail.com | Data exploration, visualization, overall project coordination            |
-| Murtaza Kha n   | myprojectstorage1747        | Feature engineering, Model selection, Model development                  |
+| Murtaza Khan    | myprojectstorage1747        | Feature engineering, Model selection, Model development                  |
 | Jayden Woo      | @marethyu64                 | Feature engineering, Model selection, Model development                  |
 | Name     | @email       | Model selection, hyperparameter tuning, model training and optimization  |
 | Name       | @email    | Model evaluation, performance analysis, results interpretation           |
