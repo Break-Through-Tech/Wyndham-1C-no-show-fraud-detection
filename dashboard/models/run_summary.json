@@ -1,12 +1,20 @@
 {
-  "features": "extended",
-  "unseen_accounts": false,
-  "min_score": 30,
-  "roc_auc": 1.0,
-  "pr_auc": 1.0,
-  "alerts": 2100,
-  "fraud_caught": 1600,
+  "model": "refined EBM + hard-to-fake backstop",
+  "trained_on": [
+    "bookings_train_may_june_1.parquet",
+    "bookings_test_july_1.parquet"
+  ],
+  "scored": [
+    "bookings_test_september.parquet"
+  ],
+  "alerts": 1599,
+  "fraud_caught": 1586,
   "fraud_total": 1600,
-  "recall": 1.0,
-  "precision": 0.7619
+  "recall": 0.9912,
+  "precision": 0.9919,
+  "false_alarms": 13,
+  "pr_auc_refined": 1.0,
+  "flagged_by_refined_only": 383,
+  "flagged_by_backstop_only": 10,
+  "flagged_by_both": 1206
 }
