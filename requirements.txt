@@ -1,5 +1,24 @@
+# Wyndham no-show fraud detection: Python dependencies
+# Install from the repo root:   pip install -r requirements.txt
+# Python 3.10 or newer recommended.
+# (google.colab is only needed inside Colab notebooks and is already installed there.)
+
+# --- core: used by almost everything ---
 pandas
 numpy
 scikit-learn
-lightgbm
-joblib
+pyarrow            # reads and writes the .parquet files
+joblib             # saves and loads trained models
+
+# --- final model and dashboard ---
+interpret-core     # Explainable Boosting Machine (EBM)
+streamlit>=1.50    # dashboard; 1.50 or newer is required (uses width="stretch")
+altair             # dashboard charts
+
+# --- earlier models and data preparation ---
+lightgbm           # notebooks/random_forest_model.ipynb
+xgboost            # notebooks/model_generation.py
+shap               # decision tree notebook, model_generation.py, EBM test notebook
+scipy              # notebooks/model_generation.py
+matplotlib         # charts in several notebooks and scripts
+duckdb             # notebooks/make_monthly_parquet.ipynb, wyndham.py
